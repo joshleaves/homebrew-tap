@@ -1,7 +1,7 @@
 class Starterpack < Formula
   desc "Reusable project setups and refreshable code snippets, vendored from GitHub"
   homepage "https://github.com/joshleaves/starterpack"
-  version "0.1.3"
+  version "0.9.0"
   license "MIT"
 
   on_macos do
